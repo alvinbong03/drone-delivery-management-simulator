@@ -1,7 +1,6 @@
-# ILP CW3 – What-If Simulation System
+# Drone Management Simulation System
 
-This project implements the full What-If Simulation required for CW3.  
-The submission contains two folders:
+The repository contains two folders:
 
 - **`ilp_cw1/`** → Spring Boot backend  
 - **`ilp_cw3_frontend/`** → React frontend  
@@ -165,3 +164,4 @@ If you see: ```running scripts is disabled on this system```
 run:
 
 ```Set-ExecutionPolicy -Scope CurrentUser RemoteSigned```
+
