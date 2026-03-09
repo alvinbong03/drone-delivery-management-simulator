@@ -1,0 +1,11 @@
+.app-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  background-color: #1d1f21;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #61dafb;
+}
